@@ -12,7 +12,7 @@ namespace SmapleProjectForJenkins
         {
             int a = 10, b = 20;
             int c = a + b;
-            Console.WriteLine("addition" + c)
+            Console.WriteLine("addition" + c);
         }
         static void Main(string[] args)
         {
